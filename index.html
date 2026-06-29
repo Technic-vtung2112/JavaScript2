@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư viện Nghệ thuật Tương tác</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="setTabFocus()">
+
+    <header>
+        <h1>Trải nghiệm Không gian Sáng tạo</h1>
+    </header>
+
+    <main>
+        <div id="image">
+            Sử dụng chuột hoặc phím Tab để chọn một hình ảnh bên dưới.
+        </div>
+
+        <div class="gallery">
+            <img class="preview" 
+                 alt="Bảng vẽ điện tử Wacom trên bàn làm việc" 
+                 src="https://images.unsplash.com/photo-1626908013943-df94de54984c?w=400&q=80" 
+                 onmouseover="upDate(this)" onmouseleave="unDo()" 
+                 onfocus="upDate(this)" onblur="unDo()">
+            
+            <img class="preview" 
+                 alt="Đồ án thiết kế truyền thông thị giác đa sắc" 
+                 src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=400&q=80" 
+                 onmouseover="upDate(this)" onmouseleave="unDo()" 
+                 onfocus="upDate(this)" onblur="unDo()">
+            
+            <img class="preview" 
+                 alt="Giao diện phần mềm đồ họa với nhiều layer" 
+                 src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&q=80" 
+                 onmouseover="upDate(this)" onmouseleave="unDo()" 
+                 onfocus="upDate(this)" onblur="unDo()">
+                 
+            <img class="preview" 
+                 alt="Bản phác thảo nhân vật game trên giấy" 
+                 src="https://images.unsplash.com/photo-1580136608260-4eb11f4b24fe?w=400&q=80" 
+                 onmouseover="upDate(this)" onmouseleave="unDo()" 
+                 onfocus="upDate(this)" onblur="unDo()">
+
+            <img class="preview" 
+                 alt="Bố cục typography trên màn hình máy tính" 
+                 src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=400&q=80" 
+                 onmouseover="upDate(this)" onmouseleave="unDo()" 
+                 onfocus="upDate(this)" onblur="unDo()">
+
+            <img class="preview" 
+                 alt="Góc setup PC gaming với đèn LED rực rỡ" 
+                 src="https://images.unsplash.com/photo-1542744094-24638ea0b46c?w=400&q=80" 
+                 onmouseover="upDate(this)" onmouseleave="unDo()" 
+                 onfocus="upDate(this)" onblur="unDo()">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html> 
